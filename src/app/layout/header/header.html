@@ -1,0 +1,40 @@
+
+<header class="main-header">
+  <div class="header-container">
+
+    <a routerLink="/" class="logo">
+      <img
+        src="/assets/images/fishcore-logo.png"
+        alt="FishCore Logo"
+      />
+    </a>
+
+    <nav class="navigation">
+      <a routerLink="/"
+         routerLinkActive="active"
+         [routerLinkActiveOptions]="{ exact: true }">
+        HOME
+      </a>
+
+      <a routerLink="/about">ABOUT THE PROJECT</a>
+      <a routerLink="/resources">RESOURCES</a>
+      <a routerLink="/opportunities">OPPORTUNITIES</a>
+      <a routerLink="/contact">CONTACT US</a>
+    </nav>
+
+    <button
+      class="search-button"
+      type="button"
+      (click)="toggleSearch()"
+      aria-label="Toggle search">
+      <span>⌕</span>
+    </button>
+
+    @if (searchOpen) {
+      <div class="search-box">
+        <input type="text" placeholder="Search FishCore..." />
+      </div>
+    }
+
+  </div>
+</header>

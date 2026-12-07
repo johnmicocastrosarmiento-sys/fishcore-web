@@ -1,0 +1,38 @@
+
+<section class="latest-news-section">
+
+  <div class="news-heading">
+    <span>LATEST UPDATES</span>
+    <h2>Latest News</h2>
+    <p>News, activities, and updates from the fisheries sector.</p>
+  </div>
+
+  <div class="news-grid">
+
+    @for (item of news; track item.title) {
+      <article class="news-card">
+
+        <img [src]="item.image" [alt]="item.title" />
+
+        <div class="news-content">
+
+          <span class="news-date">
+            {{ item.date }}
+          </span>
+
+          <h3>{{ item.title }}</h3>
+
+          <p>{{ item.description }}</p>
+
+          <a href="#" (click)="$event.preventDefault()">
+            READ MORE →
+          </a>
+
+        </div>
+
+      </article>
+    }
+
+  </div>
+
+</section>
