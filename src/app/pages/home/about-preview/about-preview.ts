@@ -5,7 +5,6 @@ import { RouterLink } from '@angular/router';
   standalone: true,
   imports: [RouterLink],
   templateUrl: './about-preview.html',
-  styleUrls: ['./about-preview.css'],
 })
 export class AboutPreview {
 }

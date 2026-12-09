@@ -1,0 +1,59 @@
+
+<section class="bg-[#f5f8fc] px-[8%] py-[75px]">
+
+  <!-- Section Heading -->
+  <div class="mb-10 text-center">
+
+    <span class="text-[13px] font-bold tracking-[2px] text-[#0872bd]">
+      STAY INFORMED
+    </span>
+
+    <h2 class="my-3 text-3xl font-bold text-[#123d70] md:text-4xl">
+      Announcements
+    </h2>
+
+    <p class="text-[#64748b]">
+      Important updates, notices, and announcements.
+    </p>
+
+  </div>
+
+  <!-- Announcement List -->
+  <div class="mx-auto grid max-w-[950px] gap-[15px]">
+
+    @for (item of announcements; track item.title) {
+
+      <article
+        class="flex flex-col items-start gap-4 border-l-[5px] border-[#0872bd] bg-white p-[25px] shadow-[0_3px_12px_#0000000d] min-[601px]:flex-row min-[601px]:items-center min-[601px]:gap-[25px]"
+      >
+
+        <!-- Announcement Date -->
+        <div class="min-w-[145px] text-sm font-bold text-[#0872bd]">
+          {{ item.date }}
+        </div>
+
+        <!-- Announcement Information -->
+        <div class="flex-1">
+
+          <h3 class="mb-2 font-bold text-[#123d70]">
+            {{ item.title }}
+          </h3>
+
+          <p class="m-0 leading-[1.6] text-[#64748b]">
+            {{ item.description }}
+          </p>
+
+        </div>
+
+        <!-- Arrow -->
+        <span class="hidden text-[25px] text-[#0872bd] min-[601px]:block">
+          →
+        </span>
+
+      </article>
+
+    }
+
+  </div>
+
+</section>

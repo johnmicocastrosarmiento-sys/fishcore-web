@@ -4,7 +4,6 @@ import { Component } from '@angular/core';
     selector: 'app-announcement',
     standalone: true,
     templateUrl: './announcement.html',
-    styleUrls: ['./announcement.css'],
 })
 export class Announcement {
     announcements = [

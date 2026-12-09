@@ -5,8 +5,8 @@ export const routes: Routes = [
   {
     path: '',
     loadComponent: () =>
-      import('./features/components/home/home')
-        .then(m => m.Home)
+      import('./layout/layout')
+        .then(m => m.Layout)
   },
   {
     path: '**',

@@ -4,6 +4,5 @@ import { Component } from '@angular/core';
     selector: 'app-page-banner',
     standalone: true,
     templateUrl: './page-banner.html',
-    styleUrls: ['./page-banner.css'],
 })
 export class PageBanner {}

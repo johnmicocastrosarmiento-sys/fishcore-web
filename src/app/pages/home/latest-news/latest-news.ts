@@ -5,7 +5,6 @@ import { Component } from '@angular/core';
   standalone: true,
   imports: [],
   templateUrl: './latest-news.html',
-  styleUrls: ['./latest-news.css'],
 })
 export class LatestNews {
     news = [
