@@ -7,6 +7,7 @@ import { PageBanner } from '../pages/home/page-banner/page-banner';
 import { Announcement } from '../pages/home/announcement/announcement';
 import { AboutPreview } from '../pages/home/about-preview/about-preview';
 import { LatestNews } from '../pages/home/latest-news/latest-news';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-home',
@@ -16,7 +17,8 @@ import { LatestNews } from '../pages/home/latest-news/latest-news';
     PageBanner,
     Announcement,
     AboutPreview,
-    LatestNews
+    LatestNews,
+    RouterOutlet
   ],
   templateUrl: './layout.html'
 })
