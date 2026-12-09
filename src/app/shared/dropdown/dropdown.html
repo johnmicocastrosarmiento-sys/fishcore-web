@@ -1,0 +1,25 @@
+    <div class="relative inline-block group">
+
+        <a class="cursor-pointer">
+            {{ title }}
+        </a>
+
+        <div
+            class="absolute left-0 top-full mt-2 min-w-48
+                bg-white shadow-lg rounded-md border border-gray-200
+                opacity-0 invisible
+                group-hover:opacity-100 group-hover:visible
+                transition-all duration-200 z-50">
+
+            @for (option of options; track option.link) {
+                <a
+                    [routerLink]="option.link"
+                    class="block px-4 py-2 text-gray-700
+                        hover:bg-gray-100 hover:text-blue-600
+                        cursor-pointer transition-colors duration-150">
+                    {{ option.label }}
+                </a>
+            }
+
+        </div>
+    </div>

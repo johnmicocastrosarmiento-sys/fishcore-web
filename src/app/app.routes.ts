@@ -40,6 +40,30 @@ export const routes: Routes = [
             .then(m => m.contact)
       },
       {
+        path: 'pressRelease',
+        loadComponent: () =>
+          import('./pages/resources/press release/pressRelease')
+            .then(m => m.pressRelease)
+      },
+      {
+        path: 'fishcoreVid',
+        loadComponent: () =>
+          import('./pages/resources/fishcore - videos/fishcoreVid')
+            .then(m => m.fishcoreVid)
+      },
+      {
+        path: 'pressRelease',
+        loadComponent: () =>
+          import('./pages/resources/press release/pressRelease')
+            .then(m => m.pressRelease)
+      },
+      {
+        path: 'pressRelease',
+        loadComponent: () =>
+          import('./pages/resources/press release/pressRelease')
+            .then(m => m.pressRelease)
+      },
+      {
         path: '**',
         loadComponent: () =>
           import('./shared/not-found/not-found')
