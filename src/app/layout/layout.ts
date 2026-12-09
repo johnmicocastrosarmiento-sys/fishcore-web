@@ -7,7 +7,7 @@ import { PageBanner } from '../pages/home/page-banner/page-banner';
 import { Announcement } from '../pages/home/announcement/announcement';
 import { AboutPreview } from '../pages/home/about-preview/about-preview';
 import { LatestNews } from '../pages/home/latest-news/latest-news';
-
+import{Footer} from'../shared/footer/footer';
 @Component({
   selector: 'app-home',
   standalone: true,
@@ -16,6 +16,7 @@ import { LatestNews } from '../pages/home/latest-news/latest-news';
     PageBanner,
     Announcement,
     AboutPreview,
+    Footer,
     LatestNews
   ],
   templateUrl: './layout.html'
