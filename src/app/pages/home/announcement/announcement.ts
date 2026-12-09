@@ -1,16 +1,30 @@
+
 import { Component } from '@angular/core';
 
 @Component({
-    selector: 'app-announcement',
-    standalone: true,
-    templateUrl: './announcement.html',
+  selector: 'app-announcement',
+  standalone: true,
+  templateUrl: './announcement.html'
 })
 export class Announcement {
-    announcements = [
-        {
-            date: '2026-12-07',
-            title: 'Fishcore Project Announcement',
-            description: 'Important updates and announcements from the Fishcore project.',
-        },
-    ];
+  announcements = [
+    {
+      title: 'Lorem Ipsum',
+      image: 'assets/images/placeholder.jpg',
+      description:
+        'Lorem ipsum is standard dummy placeholder text used in graphic design, publishing, and web development to preview layouts and typography without distracting readers with meaningful copy.'
+    },
+    {
+      title: 'Lorem Ipsum',
+      image: 'assets/images/placeholder.jpg',
+      description:
+        'Lorem ipsum is standard dummy placeholder text used in graphic design, publishing, and web development to preview layouts and typography without distracting readers with meaningful copy.'
+    },
+    {
+      title: 'Lorem Ipsum',
+      image: 'assets/images/placeholder.jpg',
+      description:
+        'Lorem ipsum is standard dummy placeholder text used in graphic design, publishing, and web development to preview layouts and typography without distracting readers with meaningful copy.'
+    }
+  ];
 }

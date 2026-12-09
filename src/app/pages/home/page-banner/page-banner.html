@@ -1,67 +1,116 @@
 
-<section
-  class="relative min-h-[580px] w-full bg-[url('/assets/images/fisheries-banner.jpg')] bg-cover bg-center bg-no-repeat"
->
+<section class="relative w-full overflow-hidden bg-[#0b3155]">
 
-  <!-- Banner Overlay -->
+  <!-- Banner Image -->
+  <img
+    src="/assets/images/bfar-banner.png"
+    alt="Bureau of Fisheries and Aquatic Resources"
+    class="block w-full h-auto"
+  />
+
+  <!-- Social Media Links -->
   <div
-    class="absolute inset-0 bg-[#ebf5fa]/60"
-  ></div>
-
-  <!-- Banner Content -->
-  <div
-    class="relative z-10 w-full px-[5%] pt-[50px] pb-[100px] text-center"
-  >
-
-    <!-- BFAR Logo -->
-    <img
-      src="/assets/images/bfar-logo.png"
-      alt="BFAR Logo"
-      class="mx-auto mb-[10px] block h-[150px] w-[150px] object-contain md:h-[210px] md:w-[210px]"
-    />
-
-    <!-- Department Name -->
-    <p
-      class="mb-[5px] text-[clamp(20px,3vw,32px)] tracking-[1px] text-[#444]"
-    >
-      DEPARTMENT OF AGRICULTURE
-    </p>
-
-    <!-- Main Heading -->
-    <h1
-      class="m-0 text-[clamp(32px,5.5vw,68px)] leading-[1.25] font-black tracking-[1px] text-[#103c70]"
-    >
-      BUREAU OF FISHERIES
-      <br />
-      AND AQUATIC RESOURCES
-    </h1>
-
-  </div>
-
-  <!-- Banner Footer / Social Links -->
-  <div
-    class="absolute bottom-[20px] left-0 z-20 flex min-h-[55px] w-full flex-wrap items-center justify-evenly gap-[15px] bg-[#e1f0f7]/65 p-[10px] text-[#183d68] md:bottom-[80px]"
+    class="absolute left-0 z-20
+           top-[68%] md:top-[66%] lg:top-[68%]
+           flex w-full flex-wrap
+           items-center justify-center
+           gap-x-4 md:gap-x-8
+           gap-y-2 px-3 md:px-4
+           text-white"
   >
 
     <!-- Facebook -->
-    <div class="flex items-center gap-[12px] text-[13px] md:text-[18px]">
-      <span class="text-[25px] font-bold">f</span>
+    <a
+      href="https://www.facebook.com/BFAR.Philippines"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="BFAR on Facebook"
+      class="flex items-center gap-2 md:gap-2
+             text-xs sm:text-sm md:text-xl
+             font-semibold transition hover:opacity-75"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 512 512"
+        class="h-5 w-5 sm:h-6 sm:w-6 md:h-9 md:w-9"
+        fill="white"
+        aria-hidden="true"
+      >
+        <path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5l0-170.3-52.8 0 0-78.2 52.8 0 0-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4l0 70.8c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2l0 27.8 83.6 0-14.4 78.2-69.3 0 0 175.9C413.8 494.8 512 386.9 512 256z"/>
+      </svg>
+
       <span>BFARPhilippines</span>
-    </div>
+    </a>
 
     <!-- X and YouTube -->
-    <div class="flex items-center gap-[12px] text-[13px] md:text-[18px]">
-      <span class="text-[25px] font-bold">𝕏</span>
-      <span>▶</span>
+    <div class="flex items-center gap-2 md:gap-2
+                text-xs sm:text-sm md:text-xl font-semibold">
+
+    <!-- X -->
+    <a
+      href="https://x.com/bfarph"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="BFAR on X"
+      class="inline-flex items-center justify-center hover:opacity-75"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 640 640"
+        class="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7"
+        fill="currentColor"
+        aria-hidden="true"
+      >
+        <path
+          d="M453.2 112L523.8 112L369.6 288.2L551 528L409 528L297.7 382.6L170.5 528L99.8 528L264.7 339.5L90.8 112L236.4 112L336.9 244.9L453.2 112zM428.4 485.8L467.5 485.8L215.1 152L173.1 152L428.4 485.8z"
+        />
+      </svg>
+    </a>  
+
+      <!-- YouTube -->
+      <a
+        href="https://www.youtube.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="BFAR on YouTube"
+        class="hover:opacity-75"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 640 640"
+          class="h-5 w-5 sm:h-6 sm:w-6 md:h-9 md:w-9"
+          fill="white"
+          aria-hidden="true"
+        >
+          <path d="M581.7 188.1C575.5 164.4 556.9 145.8 533.4 139.5C490.9 128 320.1 128 320.1 128C320.1 128 149.3 128 106.7 139.5C83.2 145.8 64.7 164.4 58.4 188.1C47 231 47 320.4 47 320.4C47 320.4 47 409.8 58.4 452.7C64.7 476.3 83.2 494.2 106.7 500.5C149.3 512 320.1 512 320.1 512C320.1 512 490.9 512 533.5 500.5C557 494.2 575.5 476.3 581.8 452.7C593.2 409.8 593.2 320.4 593.2 320.4C593.2 320.4 593.2 231 581.8 188.1zM264.2 401.6L264.2 239.2L406.9 320.4L264.2 401.6z"/>
+        </svg>
+      </a>
+
       <span>@bfarph</span>
     </div>
 
     <!-- Website -->
-    <div class="flex items-center gap-[12px] text-[13px] md:text-[18px]">
-      <span class="text-[25px] font-bold">◎</span>
+    <a
+      href="https://www.bfar.da.gov.ph/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="BFAR Website"
+      class="flex items-center gap-2 md:gap-2
+             text-xs sm:text-sm md:text-xl
+             font-semibold transition hover:opacity-75"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 640 640"
+        class="h-5 w-5 sm:h-6 sm:w-6 md:h-9 md:w-9"
+        fill="white"
+        aria-hidden="true"
+      >
+        <path d="M415.9 344L225 344C227.9 408.5 242.2 467.9 262.5 511.4C273.9 535.9 286.2 553.2 297.6 563.8C308.8 574.3 316.5 576 320.5 576C324.5 576 332.2 574.3 343.4 563.8C354.8 553.2 367.1 535.8 378.5 511.4C398.8 467.9 413.1 408.5 416 344zM224.9 296L415.8 296C413 231.5 398.7 172.1 378.4 128.6C367 104.2 354.7 86.8 343.3 76.2C332.1 65.7 324.4 64 320.4 64C316.4 64 308.7 65.7 297.5 76.2C286.1 86.8 273.8 104.2 262.4 128.6C242.1 172.1 227.8 231.5 224.9 296zM176.9 296C180.4 210.4 202.5 130.9 234.8 78.7C142.7 111.3 74.9 195.2 65.5 296L176.9 296zM65.5 344C74.9 444.8 142.7 528.7 234.8 561.3C202.5 509.1 180.4 429.6 176.9 344L65.5 344zM463.9 344C460.4 429.6 438.3 509.1 406 561.3C498.1 528.6 565.9 444.8 575.3 344L463.9 344zM575.3 296C565.9 195.2 498.1 111.3 406 78.7C438.3 130.9 460.4 210.4 463.9 296L575.3 296z"/>
+      </svg>
+
       <span>www.bfar.da.gov.ph</span>
-    </div>
+    </a>
 
   </div>
-
 </section>

@@ -1,57 +1,51 @@
 
-<section class="bg-[#f5f8fc] px-[8%] py-[75px]">
+<section class="bg-[#e8f0ff] px-[8%] py-[55px]">
 
   <!-- Section Heading -->
-  <div class="mb-10 text-center">
-
-    <span class="text-[13px] font-bold tracking-[2px] text-[#0872bd]">
-      STAY INFORMED
+  <div class="mb-8 text-center">
+    <span class="text-[11px] font-bold uppercase text-[#123d70]">
+      Latest
     </span>
 
-    <h2 class="my-3 text-3xl font-bold text-[#123d70] md:text-4xl">
-      Announcements
+    <h2 class="mt-1 text-3xl font-extrabold uppercase text-[#123d70]">
+      Announcement
     </h2>
-
-    <p class="text-[#64748b]">
-      Important updates, notices, and announcements.
-    </p>
-
   </div>
 
-  <!-- Announcement List -->
-  <div class="mx-auto grid max-w-[950px] gap-[15px]">
+  <!-- Announcement Cards -->
+  <div class="mx-auto grid max-w-[1200px] grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
 
-    @for (item of announcements; track item.title) {
+    @for (item of announcements; track $index) {
+      <article class="overflow-hidden">
 
-      <article
-        class="flex flex-col items-start gap-4 border-l-[5px] border-[#0872bd] bg-white p-[25px] shadow-[0_3px_12px_#0000000d] min-[601px]:flex-row min-[601px]:items-center min-[601px]:gap-[25px]"
-      >
+        <!-- Image -->
+        <div class="relative overflow-hidden rounded-md">
+          <img
+            [src]="item.image"
+            [alt]="item.title"
+            class="h-[180px] w-full object-cover"
+          />
 
-        <!-- Announcement Date -->
-        <div class="min-w-[145px] text-sm font-bold text-[#0872bd]">
-          {{ item.date }}
+          <!-- Image Overlay -->
+          <div class="absolute bottom-0 left-0 flex w-full items-center gap-2 bg-white/75 px-3 py-2 backdrop-blur-sm">
+                        <img
+              src="assets/images/fishcore-logo.png"
+              alt="FishCore Logo"
+              class="h-7 w-auto object-contain"
+            />
+
+            <span class="text-sm font-semibold text-black">
+              {{ item.title }}
+            </span>
+          </div>
         </div>
 
-        <!-- Announcement Information -->
-        <div class="flex-1">
-
-          <h3 class="mb-2 font-bold text-[#123d70]">
-            {{ item.title }}
-          </h3>
-
-          <p class="m-0 leading-[1.6] text-[#64748b]">
-            {{ item.description }}
-          </p>
-
-        </div>
-
-        <!-- Arrow -->
-        <span class="hidden text-[25px] text-[#0872bd] min-[601px]:block">
-          →
-        </span>
+        <!-- Description -->
+        <p class="mt-3 text-[11px] leading-[1.6] text-[#26364a]">
+          {{ item.description }}
+        </p>
 
       </article>
-
     }
 
   </div>

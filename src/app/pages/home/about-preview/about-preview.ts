@@ -1,10 +1,11 @@
+
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+
 @Component({
   selector: 'app-about-preview',
   standalone: true,
   imports: [RouterLink],
-  templateUrl: './about-preview.html',
+  templateUrl: './about-preview.html'
 })
-export class AboutPreview {
-}
+export class AboutPreview {}
