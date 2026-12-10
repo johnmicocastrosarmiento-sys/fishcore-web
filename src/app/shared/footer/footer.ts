@@ -10,11 +10,11 @@ export class Footer {
   readonly grievanceLinks = [
     {
       label: 'World Bank Grievance Redress Service',
-      url: 'https://www.worldbank.org/en/projects-operations/products-and-services/grievance-redress-service',
+      url: 'https://www.worldbank.org/en/projects-operations/products-and-services/grievance-redress-service#file',
     },
     {
       label: 'World Bank Inspection Panel',
-      url: 'https://www.inspectionpanel.org/',
+      url: 'https://www.worldbank.org/en/about/unit/integrity-vice-presidency?fbclid=IwAR2e1xTR0lkT3JmpF5ksJtI2pOkElQJaPNcX93t4evyvHlSsgpCFHEQ_e28',
     },
   ];
 
