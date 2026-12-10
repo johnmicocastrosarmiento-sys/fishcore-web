@@ -1,5 +1,10 @@
+<<<<<<< HEAD
 
 <header class="sticky top-0 z-[1000] w-full bg-white shadow-[0_2px_6px_rgba(0,0,0,0.15)]">
+=======
+<header class="main-header">
+  <div class="header-container">
+>>>>>>> fe35c6c01e484ee314c3161d6fe14d4d5e5c2e55
 
   <div class="flex min-h-[105px] w-full flex-wrap items-center justify-between gap-5 px-[3%] py-3">
 
@@ -12,11 +17,44 @@
       />
     </a>
 
+<<<<<<< HEAD
     <!-- Navigation and Search - Right -->
     <div class="ml-auto flex flex-wrap items-center justify-end gap-6 lg:gap-8">
 
       <!-- Navigation -->
       <nav class="flex flex-wrap items-center justify-end gap-x-5 gap-y-3 lg:gap-x-[35px]">
+=======
+    <nav class="navigation">
+
+      <a routerLink="/"
+         routerLinkActive="active"
+         [routerLinkActiveOptions]="{ exact: true }">
+        HOME
+      </a>
+
+      <a routerLink="/overview">ABOUT THE PROJECT</a>
+        
+      <dropdown 
+        title="RESOURCES"
+        [options]="resourceOptions"   
+        (activeChange)="resourcesActive = $event"
+        [ngClass]="resourcesActive ? 'text-blue-600 font-semibold' : 'text-gray-700'">
+        </dropdown>
+        
+      
+      <dropdown
+        title="OPPORTUNITIES"
+        [options]="opportunitiesOptions"
+        (activeChange)="opportunitiesActive = $event"  
+        [ngClass]="opportunitiesActive ? 'text-blue-600 font-semibold' : 'text-gray-700'">
+       
+      </dropdown>
+
+
+      <a routerLink="/contact">CONTACT US</a>
+
+    </nav>
+>>>>>>> fe35c6c01e484ee314c3161d6fe14d4d5e5c2e55
 
         <a
           routerLink="/"
@@ -98,5 +136,9 @@
     }
 
   </div>
+<<<<<<< HEAD
 
 </header>
+=======
+</header>
+>>>>>>> fe35c6c01e484ee314c3161d6fe14d4d5e5c2e55
