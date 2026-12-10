@@ -1,50 +1,33 @@
 
 import { Component } from '@angular/core';
-<<<<<<< HEAD
-import {
-  RouterLink,
-  RouterLinkActive
-} from '@angular/router';
-=======
 import { RouterLink, RouterLinkActive } from '@angular/router';
-import { dropdown } from '../dropdown/dropdown';
 import { NgClass } from '@angular/common';
->>>>>>> fe35c6c01e484ee314c3161d6fe14d4d5e5c2e55
+import { dropdown } from '../dropdown/dropdown';
 
 @Component({
   selector: 'app-header',
   standalone: true,
-<<<<<<< HEAD
   imports: [
     RouterLink,
-    RouterLinkActive
+    RouterLinkActive,
+    dropdown,
+    NgClass
   ],
-  templateUrl: './header.html'
+  templateUrl: './header.html',
+  styleUrls: ['./header.css']
 })
 export class Header {
 
   searchOpen = false;
-=======
-  imports: [RouterLink, RouterLinkActive, dropdown, NgClass],
-  templateUrl: './header.html',
-  styleUrls: ['./header.css'],
-})
-export class Header {
-
-  searchOpen: boolean = false;
 
   // Active dropdown states
   resourcesActive = false;
   opportunitiesActive = false;
->>>>>>> fe35c6c01e484ee314c3161d6fe14d4d5e5c2e55
 
   toggleSearch(): void {
     this.searchOpen = !this.searchOpen;
   }
 
-<<<<<<< HEAD
-}
-=======
   resourceOptions = [
     { label: 'press release', link: '/pressRelease' },
     { label: 'fishcore publication', link: '/fishcorePub' },
@@ -58,4 +41,3 @@ export class Header {
   ];
 
 }
->>>>>>> fe35c6c01e484ee314c3161d6fe14d4d5e5c2e55
