@@ -1,17 +1,25 @@
+
 import { Component } from '@angular/core';
-import { RouterLink, RouterLinkActive } from '@angular/router';
+import {
+  RouterLink,
+  RouterLinkActive
+} from '@angular/router';
 
 @Component({
   selector: 'app-header',
   standalone: true,
-  imports: [RouterLink, RouterLinkActive],
-  templateUrl: './header.html',
-  styleUrls: ['./header.css'],
+  imports: [
+    RouterLink,
+    RouterLinkActive
+  ],
+  templateUrl: './header.html'
 })
 export class Header {
-    searchOpen: boolean = false;
 
-    toggleSearch(): void {
-        this.searchOpen = !this.searchOpen;
-    }
+  searchOpen = false;
+
+  toggleSearch(): void {
+    this.searchOpen = !this.searchOpen;
+  }
+
 }

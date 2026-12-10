@@ -3,10 +3,79 @@
 
   <!-- Banner Image -->
   <img
-    src="/assets/images/bfar-banner.png"
+    [src]="images[currentSlide]"
     alt="Bureau of Fisheries and Aquatic Resources"
     class="block w-full h-auto"
   />
+
+  <!-- Previous Button -->
+  <button
+    type="button"
+    (click)="previousSlide()"
+    aria-label="Previous banner"
+    class="absolute left-3 md:left-6 top-1/2 -translate-y-1/2 z-30
+       flex items-center justify-center
+       h-9 w-9 md:h-12 md:w-12
+       rounded-full bg-[#0b3155]/45 text-white/80
+       border border-white/20
+       hover:bg-[#0b3155]/75 hover:text-white
+       transition duration-300"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.5"
+      class="h-5 w-5 md:h-7 md:w-7"
+    >
+      <path d="M15 18l-6-6 6-6" />
+    </svg>
+  </button>
+
+  <!-- Next Button -->
+  <button
+    type="button"
+    (click)="nextSlide()"
+    aria-label="Next banner"
+    class="absolute right-3 md:right-6 top-1/2 -translate-y-1/2 z-30
+           flex items-center justify-center
+           h-9 w-9 md:h-12 md:w-12
+           rounded-full bg-[#0b3155]/45 text-white/80
+          border border-white/20
+          hover:bg-[#0b3155]/75 hover:text-white
+          transition duration-300"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.5"
+      class="h-5 w-5 md:h-7 md:w-7"
+    >
+      <path d="M9 18l6-6-6-6" />
+    </svg>
+  </button>
+
+  <!-- Slide Indicators -->
+  <div class="absolute bottom-3 left-0 z-30 flex w-full justify-center gap-2">
+    @for (image of images; track $index) {
+      <button
+        type="button"
+        (click)="currentSlide = $index; resetAutoSlide()"
+        [attr.aria-label]="'Go to banner ' + ($index + 1)"
+        class="h-2.5 rounded-full transition-all duration-300"
+        class="absolute left-0 z-20
+       top-[68%] md:top-[66%] lg:top-[68%]
+       flex w-full flex-wrap
+       items-center justify-center
+       gap-x-4 md:gap-x-8
+       gap-y-2 px-3 md:px-4
+       text-white"
+      ></button>
+    }
+  </div>
 
   <!-- Social Media Links -->
   <div
@@ -69,7 +138,7 @@
 
       <!-- YouTube -->
       <a
-        href="https://www.youtube.com/"
+        href="https://www.youtube.com/BFARPH"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="BFAR on YouTube"

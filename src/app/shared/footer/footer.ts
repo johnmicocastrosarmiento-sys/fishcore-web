@@ -19,8 +19,8 @@ export class Footer {
   ];
 
   readonly socialLinks = [
-    { label: 'Facebook', url: 'https://www.facebook.com/' },
-    { label: 'YouTube', url: 'https://www.youtube.com/' },
-    { label: 'Instagram', url: 'https://www.instagram.com/' },
+    { label: 'Facebook', url: 'https://www.facebook.com/BFAR.Philippines/' },
+    { label: 'YouTube', url: 'https://www.youtube.com/BFARPH/' },
+    { label: 'Instagram', url: 'https://www.instagram.com/bfarph/' },
   ];
 }
