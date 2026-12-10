@@ -2,7 +2,8 @@
     class="relative inline-block group"
     routerLinkActive
     #rla="routerLinkActive"
-    [routerLinkActiveOptions]="{ exact: false }">
+    [routerLinkActiveOptions]="{ exact: false }"
+    (isActiveChange)="activeChange.emit($event)">
 
     <a class="cursor-pointer">
         {{ title }}

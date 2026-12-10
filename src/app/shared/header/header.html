@@ -20,12 +20,18 @@
         
       <dropdown 
         title="RESOURCES"
-        [options]="resourceOptions">
+        [options]="resourceOptions"   
+        (activeChange)="resourcesActive = $event"
+        [ngClass]="resourcesActive ? 'text-blue-600 font-semibold' : 'text-gray-700'">
+        </dropdown>
         
-      </dropdown>
+      
       <dropdown
         title="OPPORTUNITIES"
-        [options]="opportunitiesOptions">
+        [options]="opportunitiesOptions"
+        (activeChange)="opportunitiesActive = $event"  
+        [ngClass]="opportunitiesActive ? 'text-blue-600 font-semibold' : 'text-gray-700'">
+       
       </dropdown>
 
 
