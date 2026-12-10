@@ -29,15 +29,15 @@ export class Header {
   }
 
   resourceOptions = [
-    { label: 'press release', link: '/pressRelease' },
-    { label: 'fishcore publication', link: '/fishcorePub' },
-    { label: 'project documents', link: '/projDocument' },
-    { label: 'fishcore videos', link: '/fishcoreVid' },
+    { label: 'PROJECT DOCUMENTS', link: '/projDocument' },
+    { label: 'FISHCORE PUBLICATION', link: '/fishcorePub' },
+    { label: 'PRESS RELEASE', link: '/pressRelease' },
+    { label: 'FISHCORE - VIDEOS', link: '/fishcoreVid' },
   ];
 
   opportunitiesOptions = [
-    { label: 'special bids and award comitee (SBAC)', link: '/sbac' },
-    { label: 'job vacancies', link: '/jobVac' },
+    { label: 'SPECIAL BIDS AND AWARD COMITEE (SBAC)', link: '/sbac' },
+    { label: 'JOB VACANCIES', link: '/jobVac' },
   ];
 
 }
