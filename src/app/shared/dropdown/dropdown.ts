@@ -1,12 +1,15 @@
-import { RouterLink } from "@angular/router";
-import { Component, Input } from "@angular/core";
+import { RouterLink, RouterLinkActive } from "@angular/router";
+import { Component, Input, Output, EventEmitter } from "@angular/core";
+
 @Component({
     standalone: true,
     templateUrl: 'dropdown.html',
-    imports: [ RouterLink ],
+    imports: [RouterLink, RouterLinkActive],
     selector: 'dropdown'
 })
-export class dropdown{
+export class dropdown {
     @Input() title = '';
     @Input() options: { label: string; link: string }[] = [];
+
+    @Output() activeChange = new EventEmitter<boolean>();
 }

@@ -20,8 +20,12 @@ export class Header {
   resourceOptions = [
     { label: 'press release', link: '/pressRelease' },
     { label: 'fishcore publication', link: '/fishcorePub' },
-    { label: 'document', link: '/pressRelease' },
+    { label: 'project documents', link: '/projDocument' },
     { label: 'fishcore videos', link: '/fishcoreVid' },
+  ];
+  opportunitiesOptions = [
+    { label: 'special bids and award comitee (SBAC)', link: '/sbac' },
+    { label: 'job vacancies', link: '/jobVac' },
   ];
 
 }

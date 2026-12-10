@@ -34,6 +34,12 @@ export const routes: Routes = [
             .then(m => m.sbac)
       },
       {
+        path: 'jobVac',
+        loadComponent: () =>
+          import('./pages/opportunities/job vacancies/jobVac')
+            .then(m => m.jobVac)
+      },
+      {
         path: 'contact',
         loadComponent: () =>
           import('./pages/contact/contact')
@@ -46,16 +52,22 @@ export const routes: Routes = [
             .then(m => m.pressRelease)
       },
       {
+        path: 'projDocument',
+        loadComponent: () =>
+          import('./pages/resources/project documents/projDocu')
+            .then(m => m.projDocu)
+      },
+      {
         path: 'fishcoreVid',
         loadComponent: () =>
           import('./pages/resources/fishcore - videos/fishcoreVid')
             .then(m => m.fishcoreVid)
       },
       {
-        path: 'pressRelease',
+        path: 'fishcorePub',
         loadComponent: () =>
-          import('./pages/resources/press release/pressRelease')
-            .then(m => m.pressRelease)
+          import('./pages/resources/fishcore publication/fishcorePub')
+            .then(m => m.fishcorePUb)
       },
       {
         path: 'pressRelease',
