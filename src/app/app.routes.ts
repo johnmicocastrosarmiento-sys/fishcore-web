@@ -80,6 +80,12 @@ export const routes: Routes = [
         loadComponent: () =>
           import('./shared/not-found/not-found')
             .then(m => m.NotFound)
+      },
+       {
+        path: '**',
+        loadComponent: () =>
+          import('./shared/not-found/not-found')
+            .then(m => m.NotFound)
       }
     ]
   }
