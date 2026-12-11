@@ -5,7 +5,7 @@ export const routes: Routes = [
   {
     path: '',
     loadComponent: () =>
-      import('./layout/layout')
+      import('./shared/layout/layout')
         .then(m => m.Layout),
 
     children: [
